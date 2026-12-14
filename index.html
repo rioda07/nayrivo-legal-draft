@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>NAYRIVO — Privacy Policy (DRAFT)</title>
+<style>
+  body { font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 0 auto; padding: 24px 20px 64px; color: #1d2320; }
+  .draft { border: 2px solid #b5651d; background: #fff6ec; padding: 12px 16px; border-radius: 6px; font-weight: 600; }
+  table { border-collapse: collapse; width: 100%; font-size: 14px; }
+  th, td { border: 1px solid #d5dbd7; padding: 8px; text-align: left; vertical-align: top; }
+  th { background: #f1f4f2; }
+  h1 { margin-bottom: 4px; }
+  .muted { color: #5b655f; }
+  nav a { margin-right: 16px; }
+</style>
+</head>
+<body>
+<nav><a href="./">Privacy policy</a><a href="delete-account.html">Delete your account</a></nav>
+<h1>NAYRIVO — Privacy Policy</h1>
+<p class="muted">Last updated: 14 December 2026</p>
+<p class="draft">DRAFT PENDING LEGAL REVIEW. This page describes what the NAYRIVO app's code actually does. It has not been reviewed by a lawyer and is not approved legal text. It is published for internal testing only and will be replaced before the app is offered to the public.</p>
+
+<h2>Who we are</h2>
+<p>NAYRIVO is a nutrition and wellbeing app for Android. "We" means the app's publisher. You can contact us through the developer e-mail address shown on the app's Google Play listing.</p>
+
+<h2>What we collect, and why</h2>
+<table>
+<tr><th>Data</th><th>When</th><th>Why</th><th>Where it goes</th></tr>
+<tr><td>E-mail address and password (the password is stored only as a secure hash)</td><td>Sign-up</td><td>Your account and sign-in</td><td>Our backend (Supabase, EU region, Frankfurt)</td></tr>
+<tr><td>Display name; optional phone number</td><td>If you add them</td><td>Your profile</td><td>Our backend</td></tr>
+<tr><td>Profile: sex, date of birth, height, weight, target weight, goal, activity level, language and units</td><td>Onboarding and Profile</td><td>To calculate your targets and show your progress</td><td>Our backend</td></tr>
+<tr><td>Food diary, water log, saved meals, body measurements, nutrition targets</td><td>When you log them</td><td>The app's core features</td><td>Our backend</td></tr>
+<tr><td>Meal photos you choose to scan</td><td>Only when you use Scan (Premium)</td><td>To estimate the meal's nutrition</td><td>Sent once to OpenAI for analysis; not stored on our backend</td></tr>
+<tr><td>Voice recordings</td><td>Only when you use cloud voice input in Coach (Premium) and accept the notice</td><td>To turn speech into text</td><td>Sent once to OpenAI for transcription; not stored on our backend. On-device voice input uses your phone's own speech service under its own terms</td></tr>
+<tr><td>Coach messages</td><td>When you chat with Coach (Premium)</td><td>To answer you, using your own recorded nutrition data</td><td>Sent to OpenAI to produce the reply. The conversation is kept only on your phone</td></tr>
+<tr><td>Location (approximate, or precise if your phone grants it)</td><td>Only when you search restaurants by distance and allow location</td><td>To find and sort restaurants near you</td><td>Sent with that search to our backend, and for "Nearby" to Google Places. Not stored in your records</td></tr>
+<tr><td>Restaurant business data and images</td><td>Only if you manage a restaurant</td><td>Publishing a restaurant and its menu</td><td>Our backend; published restaurants are visible to signed-in users. Team invitations are e-mailed through Resend</td></tr>
+<tr><td>Subscription purchase records</td><td>When you subscribe through Google Play</td><td>To verify your Premium access</td><td>Our backend. Payment details stay with Google</td></tr>
+<tr><td>Usage counters and game progress</td><td>When you use Scan, Coach, voice, Nearby or Nayri's Grove</td><td>Fair-use limits; your Grove progress</td><td>Our backend</td></tr>
+</table>
+<p>We do not sell your data, use it for advertising, or include advertising or analytics SDKs in the app. We do not use your food choices to rank or judge you.</p>
+
+<h2>Service providers</h2>
+<ul>
+<li>Supabase — database, sign-in, file storage (EU).</li>
+<li>OpenAI — meal analysis, Coach replies, transcription.</li>
+<li>Google — Play billing; Places, only for "Nearby".</li>
+<li>Resend — e-mail for restaurant team invitations.</li>
+</ul>
+
+<h2>Your choices and rights</h2>
+<ul>
+<li><strong>Download your data:</strong> in the app, Profile → Download my data.</li>
+<li><strong>Delete your account:</strong> in the app, Profile → Delete account. This removes your account and your data from our backend. See <a href="delete-account.html">Delete your account</a>.</li>
+<li>You can correct your data in the app at any time.</li>
+<li>Depending on where you live (for example under the EU GDPR) you may have further rights. Contact us to use them.</li>
+</ul>
+
+<h2>Children</h2>
+<p>NAYRIVO is intended for adults (18 and over).</p>
+
+<h2>Security</h2>
+<p>Data is sent over encrypted connections (HTTPS). Server-side row-level security restricts your records to your own account.</p>
+
+<h2>Changes</h2>
+<p>We will update this page, and the date above, when our practices change.</p>
+</body>
+</html>
